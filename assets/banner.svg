@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+  <defs>
+    <radialGradient id="glowA" cx="0.82" cy="0.15" r="0.6">
+      <stop offset="0" stop-color="#ff9f1c" stop-opacity="0.38"/>
+      <stop offset="1" stop-color="#ff9f1c" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="0.08" cy="1" r="0.55">
+      <stop offset="0" stop-color="#2ec4b6" stop-opacity="0.30"/>
+      <stop offset="1" stop-color="#2ec4b6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="name" x1="0" x2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.55" stop-color="#ffe2b8"/>
+      <stop offset="1" stop-color="#ff9f1c"/>
+    </linearGradient>
+    <clipPath id="card"><rect width="1200" height="320" rx="22"/></clipPath>
+    <style>
+      .f { font-family: 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+      .m { font-family: 'Cascadia Code', Consolas, 'SFMono-Regular', Menlo, monospace; }
+      .up { opacity: 0; animation: up .9s cubic-bezier(.2,.8,.2,1) forwards; }
+      .d1 { animation-delay: .1s } .d2 { animation-delay: .35s } .d3 { animation-delay: .6s } .d4 { animation-delay: .85s }
+      @keyframes up { from { opacity: 0; transform: translateY(18px) } to { opacity: 1; transform: none } }
+      .w { opacity: 0; animation: cycle 16s infinite; }
+      .w2 { animation-delay: 4s } .w3 { animation-delay: 8s } .w4 { animation-delay: 12s }
+      @keyframes cycle {
+        0% { opacity: 0; transform: translateY(14px) }
+        4%, 21% { opacity: 1; transform: none }
+        25%, 100% { opacity: 0; transform: translateY(-14px) }
+      }
+      .road { stroke-dasharray: 34 26; animation: drive 1.6s linear infinite; }
+      @keyframes drive { to { stroke-dashoffset: -60 } }
+      .caret { animation: blink 1s steps(1) infinite; }
+      @keyframes blink { 50% { opacity: 0 } }
+      .pulse { animation: pulse 2.4s ease-in-out infinite; transform-origin: 1086px 62px; }
+      @keyframes pulse { 0%,100% { opacity: .35; transform: scale(1) } 50% { opacity: 1; transform: scale(1.25) } }
+    </style>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect width="1200" height="320" fill="#0b0f14"/>
+    <rect width="1200" height="320" fill="url(#glowA)"/>
+    <rect width="1200" height="320" fill="url(#glowB)"/>
+
+    <!-- fine grid -->
+    <g stroke="#ffffff" stroke-opacity="0.035">
+      <path d="M0 64H1200M0 128H1200M0 192H1200M0 256H1200"/>
+      <path d="M150 0V320M300 0V320M450 0V320M600 0V320M750 0V320M900 0V320M1050 0V320"/>
+    </g>
+
+    <!-- status dot -->
+    <circle class="pulse" cx="1086" cy="62" r="5" fill="#2ec4b6"/>
+    <text class="m" x="1100" y="67" fill="#8b98a5" font-size="14">building</text>
+
+    <text class="m up d1" x="72" y="86" fill="#ff9f1c" font-size="16" letter-spacing="3">HEY, I'M</text>
+    <text class="f up d2" x="68" y="158" fill="url(#name)" font-size="72" font-weight="800" letter-spacing="-2">Sharath Swaroop</text>
+
+    <g class="up d3">
+      <text class="f" x="72" y="208" fill="#c9d1d9" font-size="26">I build</text>
+      <g class="f" font-size="26" font-weight="700" fill="#ffffff">
+        <text class="w"    x="160" y="208">voice AI agents that run my WhatsApp</text>
+        <text class="w w2" x="160" y="208">a travel app for all of Karnataka</text>
+        <text class="w w3" x="160" y="208">Flutter + Supabase apps people use</text>
+        <text class="w w4" x="160" y="208">things that ship, not just demos</text>
+      </g>
+    </g>
+
+    <text class="m up d4" x="72" y="250" fill="#8b98a5" font-size="15">CSE student · Bengaluru · apps, agents &amp; games<tspan class="caret" fill="#ff9f1c"> ▍</tspan></text>
+
+    <!-- road -->
+    <path d="M0 300H1200" stroke="#ffffff" stroke-opacity="0.08" stroke-width="10"/>
+    <path class="road" d="M0 300H1200" stroke="#ff9f1c" stroke-opacity="0.75" stroke-width="3"/>
+  </g>
+</svg>
