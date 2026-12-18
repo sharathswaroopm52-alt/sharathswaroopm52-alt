@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="190" viewBox="0 0 1200 190"><defs><clipPath id="c"><path d="M0 0H1200V190H0V0Z"/></clipPath><style>
+.s { font-family: 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; } .m { font-family: 'Cascadia Code', Consolas, 'SFMono-Regular', Menlo, monospace; }
+.up { }
+@keyframes up { from { opacity: 0; transform: translateY(14px) } to { opacity: 1; transform: none } }
+.grow { }
+@keyframes grow { to { transform: scaleX(1) } }
+.pulse { animation: pulse 2.4s ease-in-out infinite; }
+@keyframes pulse { 0%,100% { opacity: .35 } 50% { opacity: 1 } }
+</style></defs><g clip-path="url(#c)"><rect width="1200" height="190" fill="#0b0f14"/><path d="M72 0.5H1128" stroke="#1c232c"/><g class="up" style="animation-delay:0.10s"><text class="s" x="72" y="108" fill="#ff9f1c" font-size="58" font-weight="800" letter-spacing="-2">17,318</text><text class="m" x="74" y="140" fill="#8b98a5" font-size="14">places mapped in Sanchari</text></g><path d="M308 44V146" stroke="#1c232c"/><g class="up" style="animation-delay:0.22s"><text class="s" x="336" y="108" fill="#e6edf3" font-size="58" font-weight="800" letter-spacing="-2">10+</text><text class="m" x="338" y="140" fill="#8b98a5" font-size="14">apps built end to end</text></g><path d="M572 44V146" stroke="#1c232c"/><g class="up" style="animation-delay:0.34s"><text class="s" x="600" y="108" fill="#e6edf3" font-size="58" font-weight="800" letter-spacing="-2">5</text><text class="m" x="602" y="140" fill="#8b98a5" font-size="14">ERP portals, 5 industries</text></g><path d="M836 44V146" stroke="#1c232c"/><g class="up" style="animation-delay:0.46s"><text class="s" x="864" y="108" fill="#e6edf3" font-size="58" font-weight="800" letter-spacing="-2">3.7k</text><text class="m" x="866" y="140" fill="#8b98a5" font-size="14">lines in my voice agent</text></g></g></svg>

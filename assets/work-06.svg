@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="116" viewBox="0 0 1200 116"><defs><clipPath id="c"><path d="M0 0H1200V116H0V0Z"/></clipPath><style>
+.s { font-family: 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; } .m { font-family: 'Cascadia Code', Consolas, 'SFMono-Regular', Menlo, monospace; }
+.up { }
+@keyframes up { from { opacity: 0; transform: translateY(14px) } to { opacity: 1; transform: none } }
+.grow { }
+@keyframes grow { to { transform: scaleX(1) } }
+.pulse { animation: pulse 2.4s ease-in-out infinite; }
+@keyframes pulse { 0%,100% { opacity: .35 } 50% { opacity: 1 } }
+</style></defs><g clip-path="url(#c)"><rect width="1200" height="116" fill="#0b0f14"/><rect class="grow" x="72" y="0" width="56" height="2" fill="#ff9f1c" style="transform-origin:72px 0"/><g class="up" style="animation-delay:0.05s"><text class="m" x="72" y="52" fill="#ff9f1c" font-size="15">06</text><text class="s" x="140" y="56" fill="#e6edf3" font-size="32" font-weight="800" letter-spacing="-1">IronPulse</text><text class="s" x="140" y="88" fill="#8b98a5" font-size="17">Gym app with QR attendance, for members and owners</text><text class="m" x="1128" y="45" text-anchor="end" fill="#8b98a5" font-size="13" letter-spacing="1">FITNESS · ANDROID</text><text class="m" x="1128" y="87" text-anchor="end" fill="#e6edf3" fill-opacity=".72" font-size="13">Flutter · QR</text></g><path d="M72 115.5H1128" stroke="#1c232c"/></g></svg>

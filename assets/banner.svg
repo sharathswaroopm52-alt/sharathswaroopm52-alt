@@ -13,7 +13,7 @@
       <stop offset="0.55" stop-color="#ffe2b8"/>
       <stop offset="1" stop-color="#ff9f1c"/>
     </linearGradient>
-    <clipPath id="card"><rect width="1200" height="320" rx="22"/></clipPath>
+    <clipPath id="card"><path d="M22 0H1178A22 22 0 0 1 1200 22V320H0V22A22 22 0 0 1 22 0Z"/></clipPath>
     <style>
       .f { font-family: 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; }
       .m { font-family: 'Cascadia Code', Consolas, 'SFMono-Regular', Menlo, monospace; }

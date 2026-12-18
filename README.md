@@ -1,64 +1,11 @@
-<p align="center">
-  <img src="assets/banner.svg" alt="Sharath Swaroop: I build apps, agents and games" width="100%"/>
-</p>
+<div align="center">
 
-<p align="center">
-  <a href="https://sanchari-lilac.vercel.app"><img src="https://img.shields.io/badge/live-Sanchari-ff9f1c?style=flat-square&labelColor=0b0f14" alt="Sanchari live"/></a>
-  <img src="https://img.shields.io/badge/based_in-Bengaluru-2ec4b6?style=flat-square&labelColor=0b0f14" alt="Bengaluru"/>
-  <img src="https://komarev.com/ghpvc/?username=sharathswaroopm52-alt&style=flat-square&color=8b98a5&label=profile+views" alt="profile views"/>
-</p>
+<img src="assets/banner.svg" width="100%" alt="Sharath Swaroop, CSE student in Bengaluru, builds apps, agents and games"/><img src="assets/numbers.svg" width="100%" alt="17,318 places mapped, 10+ apps, 5 ERP portals, 3.7k-line voice agent"/><img src="assets/work.svg" width="100%" alt="Selected work"/><a href="https://sanchari-lilac.vercel.app"><img src="assets/work-01.svg" width="100%" alt="Sanchari ಸಂಚಾರಿ: Travel app for all of Karnataka: 31 districts, guides, trip planner"/></a><img src="assets/work-02.svg" width="100%" alt="Buddy: Voice assistant that reads, writes and sends my WhatsApp"/><img src="assets/work-03.svg" width="100%" alt="ERP Suite: Admin portals for schools, restaurants, clinics, stores, companies"/><img src="assets/work-04.svg" width="100%" alt="Success Academy: Student, parent, teacher and admin apps for one school"/><img src="assets/work-05.svg" width="100%" alt="AI Money Tracker: Plans budgets by chat, audits your month, encrypted sync"/><img src="assets/work-06.svg" width="100%" alt="IronPulse: Gym app with QR attendance, for members and owners"/><img src="assets/work-07.svg" width="100%" alt="RaceIQ: Phone on a rental kart in, F1-style lap report out"/><img src="assets/work-08.svg" width="100%" alt="Spark Code: Rooms, coding contests and hiring for developers"/><img src="assets/work-09.svg" width="100%" alt="Momenza: Guests scan a QR and drop photos into one event album"/><img src="assets/freelance.svg" width="100%" alt="Taking freelance work: websites, mobile apps, ERP portals, AI agents, backends"/><img src="assets/stack.svg" width="100%" alt="Stack: Python, JavaScript, TypeScript, Dart, React, Flutter, Supabase, Postgres, Gemini"/>
 
-CSE student who'd rather ship than plan. I build **mobile apps, AI agents and web platforms** end to end: UI, backend, database, deployment. Most of my work is in private repos (client and college projects), so here's what it is.
+**[Start a project →](https://github.com/sharathswaroopm52-alt/sharathswaroopm52-alt/issues/new?title=Project%20enquiry&body=What%20do%20you%20want%20built%3F%0A%0ATimeline%3A%0ABudget%3A%0AHow%20to%20reach%20you%3A)** &nbsp;·&nbsp; [Try Sanchari live →](https://sanchari-lilac.vercel.app)
 
----
+<br/>
 
-### Things I've built
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sharathswaroopm52-alt/sharathswaroopm52-alt/output/snake-dark.svg"/><img width="100%" alt="contribution snake" src="https://raw.githubusercontent.com/sharathswaroopm52-alt/sharathswaroopm52-alt/output/snake.svg"/></picture>
 
-**[Sanchari ಸಂಚಾರಿ](https://sanchari-lilac.vercel.app)**: a travel app for all of Karnataka<br/>
-17,000+ places across 31 districts from OpenStreetMap, 49 travel guides, a trip planner with fuel and budget maths, homestay listings with host and admin apps, live weather and NDMA disaster alerts, and Google Maps navigation. English and ಕನ್ನಡ.<br/>
-`JavaScript` `Supabase + Postgres RLS` `Vercel serverless` `Google Maps` `Python data pipelines`
-
-**Buddy**: a voice AI agent that runs my WhatsApp<br/>
-Talk to it and it writes and sends messages, sums up group chats, auto-replies to small talk (it asks me first about plans, money and anything personal), writes letters, schedules birthday wishes, sends files and makes calls. Speaks Kanglish with friends, polite English with teachers.<br/>
-`Python` `Gemini` `Windows UI Automation` `speech recognition` `neural TTS` `RNNoise`
-
-**ERP portals for real businesses**<br/>
-Admin portals that run the day-to-day of a business: roles and permissions, billing and payments, inventory, staff and attendance, and reports.<br/>
-🏫 **Education**: schools and colleges (25 modules, 9 roles: admissions, fees, attendance, exams, timetable)<br/>
-🍽️ **Restaurants**: orders, tables, kitchen and billing<br/>
-🏥 **Clinics**: patients, appointments, prescriptions and billing<br/>
-🛒 **Stores**: stock, purchase, POS billing and GST invoices<br/>
-🏢 **Companies**: employees, payroll, leave and projects<br/>
-`React` `Vite` `Supabase`
-
-**Android apps (APK)**<br/>
-📚 **Success Academy**: school app with separate student, parent, teacher and admin views, also on Windows. `React` `Capacitor` `Electron` `Supabase`<br/>
-💰 **AI Money Tracker**: tracks spending, plans budgets by chat, gives weekly, monthly and yearly reports, with end-to-end encrypted sync. `Flutter` `Supabase`<br/>
-🏋️ **IronPulse**: gym app with QR attendance, one app for members and one for owners. `Flutter`<br/>
-📝 **CBSE Prep**: Class 10 board exam practice. `Flutter` `Supabase`<br/>
-🏎️ **RaceIQ**: put a phone on a rental kart and get an F1-style lap report. `Python` `Flutter`
-
-**Spark Code**: a community platform for coders<br/>
-Discord-style rooms, coding contests with thousands of problems, and hiring.
-
-**Momenza**: event photo sharing<br/>
-Guests scan a QR code and upload photos to one shared event album.
-
----
-
-### Tools I use
-
-<p>
-  <img src="https://skillicons.dev/icons?i=py,js,ts,dart,flutter,react,vite,html,css,tailwind&perline=10" alt="languages and frameworks"/>
-  <br/>
-  <img src="https://skillicons.dev/icons?i=supabase,postgres,nodejs,vercel,threejs,electron,unreal,git,github,vscode&perline=10" alt="backend and tools"/>
-</p>
-
----
-
-### Contributions
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sharathswaroopm52-alt/sharathswaroopm52-alt/output/snake-dark.svg"/>
-  <img alt="contribution snake" src="https://raw.githubusercontent.com/sharathswaroopm52-alt/sharathswaroopm52-alt/output/snake.svg"/>
-</picture>
+</div>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150"><defs><clipPath id="c"><path d="M0 0H1200V150H0V0Z"/></clipPath><style>
+.s { font-family: 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; } .m { font-family: 'Cascadia Code', Consolas, 'SFMono-Regular', Menlo, monospace; }
+.up { }
+@keyframes up { from { opacity: 0; transform: translateY(14px) } to { opacity: 1; transform: none } }
+.grow { }
+@keyframes grow { to { transform: scaleX(1) } }
+.pulse { animation: pulse 2.4s ease-in-out infinite; }
+@keyframes pulse { 0%,100% { opacity: .35 } 50% { opacity: 1 } }
+</style></defs><g clip-path="url(#c)"><rect width="1200" height="150" fill="#0b0f14"/><text class="m up" x="72" y="70" fill="#ff9f1c" font-size="14" letter-spacing="3">SELECTED WORK</text><text class="s up" style="animation-delay:0.15s" x="70" y="118" fill="#e6edf3" font-size="44" font-weight="800" letter-spacing="-1.5">Things I've shipped</text><text class="m up" style="animation-delay:0.30s" x="1128" y="118" text-anchor="end" fill="#8b98a5" font-size="14">09 projects · 2025 → now</text><path d="M72 149.5H1128" stroke="#1c232c"/></g></svg>
